@@ -223,6 +223,18 @@
       }
       .sec-head .side-link:hover { color: var(--ice-hi); }
 
+
+      /* ---- intro ---- */
+      .intro { padding: 96px 0 0; }
+      .intro-in { max-width: 660px; margin: 0 auto; text-align: center; }
+      .intro p {
+        font-family: var(--body-font); font-weight: 300;
+        font-size: 15.5px; line-height: 1.9; color: var(--ink);
+        margin: 0 0 24px;
+      }
+      .intro p:last-child { margin-bottom: 0; color: var(--muted); font-style: italic; }
+      @media (max-width: 560px) { .intro { padding-top: 72px; } .intro p { font-size: 14.5px; } }
+
       /* ---- gigs ---- */
       .gigs-col { max-width: 660px; margin: 0 auto; }
       .gig { border-bottom: 1px solid var(--line-soft); }
@@ -510,6 +522,17 @@
         <a class="scroll-cue" href="#gigs">TOUR DATES</a>
         <a class="scroll-arrow" href="#gigs" aria-label="Scroll down to next gigs"><span class="arrow" aria-hidden="true">↓</span></a>
       </div>
+
+      <!-- INTRO -->
+      <section class="intro" aria-label="About SOLR">
+        <div class="wrap">
+          <div class="intro-in">
+            <p>There is a certain feeling that exists between moments. The energy of a crowded room, the connection of people moving to the same rhythm, the intensity of a night that feels like it could last forever. And then, the quiet of an empty studio, time spent in nature, the stillness of a landscape or the sound of nothing but your own thoughts. SOLR's world lives somewhere between these moments.</p>
+            <p>Rooted in melodic house and indie dance, the Greek DJ and music producer brings together club rhythms, organic textures and analog synthesis, balancing movement with atmosphere, energy with emotion. Releases on Armada, Unreleased, Radiant, Eklektisch and others.</p>
+            <p>An ever-evolving exploration of sound, feeling and memory, where the energy of the present meets the nostalgia of what stays with us.</p>
+          </div>
+        </div>
+      </section>
 
       <!-- NEXT GIGS -->
       <section id="gigs">
